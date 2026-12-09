@@ -1,6 +1,6 @@
 cask "kknow" do
-  version "0.11.0"
-  sha256 "c927ac3108d759b46904a75aebb026e2f8870fbefe5cc1eba6a98c600b114b8b"
+  version "0.12.0"
+  sha256 "0dedd1c0791bdc2106df9939a5c6bcb97fc1978d5455b4c015aeb4c2069e106b"
 
   url "https://github.com/akuchin/kknow/releases/download/v#{version}/kknow_#{version}_aarch64.dmg"
   name "kknow"
